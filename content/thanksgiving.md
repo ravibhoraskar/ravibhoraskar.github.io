@@ -36,6 +36,7 @@ noheader: true
 | **12:15 PM** | ✂️ **Foil Off: Stuffing & Gratin** | Carefully remove foil from both the **Stuffing** and **Bean Gratin** to crisp the top. |
 | **12:20 PM** | ✂️ **Foil Off: Mac & Cheese** | Carefully remove foil from the **Mac and Cheese** for final browning. |
 | **12:25 PM** | 🍷 **Uncork Wine** | Pour a test splash of **Beaujolais** and set bottles/glasses on table. |
+| **12:25 PM** | 🍷 **Prepare Salad** | Mix the salad with the dressing |
 | **12:27 PM** | 🫖 **Microwave: Gravy** | Heat **Gravy** in microwave for 2–3 minutes until steaming hot. Pour into boat. |
 | **12:30 PM** | 🍽️ **SERVE LUNCH!** | Pull all 4 dishes from oven. Transfer to trivets and enjoy your meal! |
 
